@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://bw37v474b66j3"]
+
+[ext_resource type="Script" path="res://main.gd" id="1_main"]
+
+[node name="Main" type="Control" unique_id=1342685639]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_main")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1851226893]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -160.0
+offset_top = -120.0
+offset_right = 160.0
+offset_bottom = 120.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 12
+
+[node name="Score" type="Label" parent="VBoxContainer" unique_id=756415408]
+layout_mode = 2
+text = "SCORE: 0"
+
+[node name="HighScore" type="Label" parent="VBoxContainer" unique_id=234627669]
+layout_mode = 2
+text = "HIGH SCORE: 0"
+
+[node name="Coins" type="Label" parent="VBoxContainer" unique_id=1877392898]
+layout_mode = 2
+text = "COINS: 0"
+
+[node name="Clicker" type="Button" parent="VBoxContainer" unique_id=2077270183]
+layout_mode = 2
+text = "+1 coins!"
+
+[node name="Chance" type="Button" parent="VBoxContainer" unique_id=741602523]
+layout_mode = 2
+text = "take a chance??? cost: 11"

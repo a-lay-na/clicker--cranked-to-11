@@ -11,8 +11,13 @@ config_version=5
 [application]
 
 config/name="Clicker: Cranked to 11"
+run/main_scene="uid://bw37v474b66j3"
 config/features=PackedStringArray("4.8", "Forward Plus")
 config/icon="res://icon.svg"
+
+[autoload]
+
+Global="*res://global.gd"
 
 [display]
 
