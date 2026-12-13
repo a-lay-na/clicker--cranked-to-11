@@ -27,7 +27,7 @@ func _take_a_chance() -> void:
 		Global.coins -= Global.affect_cost
 		var choose_chance = randi_range(1, 2)
 		if choose_chance == 1:
-			Global.coin_rate += randi_range(-11, 11)
+			Global.coin_rate = randi_range(-11, 11)
 		if choose_chance == 2:
 			Global.coins += 11*randi_range(-11, 11)
 
